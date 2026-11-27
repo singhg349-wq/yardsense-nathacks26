@@ -1,6 +1,6 @@
 # YardSense
 
-**A group-level construction equipment decision engine that decides whether to move an idle owned unit, rent from a sister rental company, rent outside, or buy — minimizing total cost for the whole group.**
+**A group-level construction equipment decision engine that decides whether to move an idle owned unit, rent from a sister rental company, rent outside, or buy using costs across the whole group.**
 
 Built during **natHacks 2026** (Construction & Manufacturing track, Nov 6–9, 2026) by a team of five. The demo uses a fictional company group (**Northgate Group**) and labelled synthetic data.
 
@@ -46,15 +46,17 @@ The live plan uses an explainable greedy allocator that reserves physical units 
 - **Frontend:** React, Vite, Leaflet, Node 24 LTS
 - **Testing & CI:** pytest (106 backend tests), Vitest (105 frontend tests), GitHub Actions on Windows & macOS
 
-## Team & Role
+## Team
 
-| Name | Role |
+Gurshmeer Singh developed the idea, spoke with people about the equipment problems they faced, and helped the team define the question YardSense answers. Five teammates built the prototype together. Contributions documented in the project history include the following.
+
+| Teammate | Contribution |
 |---|---|
-| **Gurshmeer Singh** | Team lead, engine, integration *(exact modules and screens: [OWNER TO CONFIRM])* |
-| **Rakshit Singh** | Team |
-| **Sreeman Reddy Gokula** | Backend, engine, data |
-| **Aarish Naiyer** | Team |
-| **Anant Gupta** | Frontend, map, infrastructure |
+| Gurshmeer Singh | Project concept, conversations with practitioners and problem definition |
+| Rakshit Singh | Configured allowed frontend origins for deployment |
+| Sreeman Reddy Gokula | Group allocation, schedule replanning and CSV imports |
+| Aarish Naiyer | Timeline drag counter, dashboard navigation and demo recording |
+| Anant Gupta | Fleet map and continuous integration workflow |
 
 Industry guidance from a construction professional (not a team member).
 
@@ -120,7 +122,6 @@ cd frontend && npm run lint && npm run build
 - All demo data represents the fictional **Northgate Group** and is labelled synthetic. The 4-week outside rates for the 19 ft scissor lift and telehandler come from public DOZR listings; most other rates are placeholders documented in `data/seed/sources.json` and the Data Upload tab.
 - The 12-month backtest is a synthetic replay illustrating the methodology, not a customer forecast.
 - Map data © OpenStreetMap contributors; dark basemap © CARTO; driving distances precomputed with OSRM.
-- Live SAP, Procore, and Textura integrations, authentication, multi-tenancy, mobile support, and a Textura leak report are roadmap items.
 
 ## License
 
