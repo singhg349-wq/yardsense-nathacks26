@@ -29,9 +29,11 @@ dist/
 build/
 .vite/
 
-# OS / editors
+# OS / editors / logs
 .DS_Store
 Thumbs.db
+*.log
+coverage/
 .idea/
 .vscode/*
 !.vscode/extensions.json
